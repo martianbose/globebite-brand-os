@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GlobeBite Menu Catalog",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "name",
+      "region",
+      "category",
+      "price_usd",
+      "packaging_cost_usd",
+      "target_prep_sec",
+      "components"
+    ],
+    "properties": {
+      "id": { "type": "string", "minLength": 1 },
+      "name": { "type": "string", "minLength": 1 },
+      "region": { "type": "string", "minLength": 1 },
+      "category": { "type": "string", "minLength": 1 },
+      "price_usd": { "type": "number", "exclusiveMinimum": 0 },
+      "packaging_cost_usd": { "type": "number", "minimum": 0 },
+      "target_prep_sec": { "type": "integer", "minimum": 1 },
+      "dietary_tags": { "type": "array", "items": { "type": "string" } },
+      "allergens": { "type": "array", "items": { "type": "string" } },
+      "components": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "object",
+          "required": ["sku", "qty"],
+          "properties": {
+            "sku": { "type": "string", "minLength": 1 },
+            "qty": { "type": "number", "exclusiveMinimum": 0 }
+          }
+        }
+      }
+    }
+  }
+}

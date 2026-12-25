@@ -1,0 +1,97 @@
+[
+  {
+    "id": "gb-kol-01",
+    "name": "Calcutta Chili-Lime Crunch Roll",
+    "region": "South Asia",
+    "category": "wrap",
+    "price_usd": 8.49,
+    "packaging_cost_usd": 0.42,
+    "target_prep_sec": 75,
+    "dietary_tags": ["halal-option", "spicy"],
+    "allergens": ["gluten", "egg", "mustard"],
+    "components": [
+      { "sku": "base-paratha-8in", "qty": 1 },
+      { "sku": "prot-crispy-thigh", "qty": 1 },
+      { "sku": "sauce-kasundi-mint", "qty": 0.06 }
+    ]
+  },
+  {
+    "id": "gb-tyo-02",
+    "name": "Shibuya Soy-Garlic Crunch Bowl",
+    "region": "East Asia",
+    "category": "bowl",
+    "price_usd": 10.29,
+    "packaging_cost_usd": 0.54,
+    "target_prep_sec": 85,
+    "dietary_tags": ["umami"],
+    "allergens": ["soy", "gluten", "sesame"],
+    "components": [
+      { "sku": "base-rice-portion", "qty": 0.22 },
+      { "sku": "prot-soy-karaage", "qty": 1 },
+      { "sku": "sauce-garlic-chili", "qty": 0.05 }
+    ]
+  },
+  {
+    "id": "gb-cdmx-03",
+    "name": "CDMX Chipotle-Lime Crunch Wrap",
+    "region": "Latin America",
+    "category": "wrap",
+    "price_usd": 8.99,
+    "packaging_cost_usd": 0.44,
+    "target_prep_sec": 70,
+    "dietary_tags": ["vegetarian", "zesty"],
+    "allergens": ["gluten"],
+    "components": [
+      { "sku": "base-tortilla-10in", "qty": 1 },
+      { "sku": "prot-al-pastor-veg", "qty": 1 },
+      { "sku": "sauce-chipotle-lime", "qty": 0.05 }
+    ]
+  },
+  {
+    "id": "gb-bey-04",
+    "name": "Levant Za'atar Toum Pocket",
+    "region": "MENA",
+    "category": "pocket",
+    "price_usd": 8.79,
+    "packaging_cost_usd": 0.40,
+    "target_prep_sec": 65,
+    "dietary_tags": ["vegan", "herbaceous"],
+    "allergens": ["gluten", "sesame"],
+    "components": [
+      { "sku": "base-flatbread-zaatar", "qty": 1 },
+      { "sku": "prot-herb-chickpea", "qty": 1 },
+      { "sku": "sauce-toum-sumac", "qty": 0.06 }
+    ]
+  },
+  {
+    "id": "gb-lis-05",
+    "name": "Atlantic Peri-Furikake Fries",
+    "region": "Global",
+    "category": "side",
+    "price_usd": 4.49,
+    "packaging_cost_usd": 0.28,
+    "target_prep_sec": 55,
+    "dietary_tags": ["vegan", "shareable"],
+    "allergens": ["fish", "soy"],
+    "components": [
+      { "sku": "side-fries-cut", "qty": 0.18 },
+      { "sku": "dust-peri-furikake", "qty": 0.015 }
+    ]
+  },
+  {
+    "id": "gb-lon-06",
+    "name": "London Crispy Roll & Fries Combo",
+    "region": "Europe",
+    "category": "combo",
+    "price_usd": 11.99,
+    "packaging_cost_usd": 0.65,
+    "target_prep_sec": 90,
+    "dietary_tags": ["halal-option"],
+    "allergens": ["gluten", "egg", "mustard", "fish", "soy"],
+    "components": [
+      { "sku": "base-paratha-8in", "qty": 1 },
+      { "sku": "prot-crispy-thigh", "qty": 1 },
+      { "sku": "side-fries-cut", "qty": 0.14 }
+    ]
+  }
+]
