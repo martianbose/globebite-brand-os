@@ -1,0 +1,17 @@
+[
+  {
+    "id": "gb-kol-01",
+    "name": "Calcutta Chili-Lime Crunch Roll",
+    "region": "South Asia",
+    "category": "wrap",
+    "price_usd": 8.49,
+    "target_prep_sec": 75,
+    "dietary_tags": ["halal-option", "spicy"],
+    "allergens": ["gluten", "egg", "mustard"],
+    "components": [
+      { "sku": "base-paratha-8in", "qty": 1 },
+      { "sku": "prot-crispy-thigh", "qty": 1 },
+      { "sku": "sauce-kasundi-mint", "qty": 0.06 }
+    ]
+  }
+]
