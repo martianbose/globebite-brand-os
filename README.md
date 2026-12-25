@@ -1,3 +1,5 @@
+[![Validate Menu Data](https://github.com/martianbose/globebite-brand-os/actions/workflows/validate-data.yml/badge.svg)](https://github.com/martianbose/globebite-brand-os/actions/workflows/validate-data.yml)
+
 # GlobeBite Brand OS
 
 Open-source blueprint for a modular global fast-food brand: schema-validated menus, cross-checked recipe SKUs, waste-aware unit economics, multi-station kitchen throughput simulation, and pytest CI.
