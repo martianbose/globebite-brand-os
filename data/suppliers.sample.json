@@ -1,0 +1,32 @@
+[
+  {
+    "supplier_id": "sup-spice-01",
+    "name": "Global Spice Hub",
+    "tier": "primary",
+    "lead_time_days": 5,
+    "regions_covered": [
+      "South Asia",
+      "MENA"
+    ]
+  },
+  {
+    "supplier_id": "sup-pack-02",
+    "name": "EcoPack Modular",
+    "tier": "secondary",
+    "lead_time_days": 9,
+    "regions_covered": [
+      "Global",
+      "Europe"
+    ]
+  },
+  {
+    "supplier_id": "sup-prot-03",
+    "name": "Pacific Rim Proteins",
+    "tier": "primary",
+    "lead_time_days": 4,
+    "regions_covered": [
+      "East Asia",
+      "Latin America"
+    ]
+  }
+]
